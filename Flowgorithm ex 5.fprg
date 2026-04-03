@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm ex 5"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-28 10:07:32 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMDk6NTY6NTcgIjszMDA5"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMTA6MDc6MzIgIjsxOzMwOTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="fatorial" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite um n&#250;mero inteiro positivo: &quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="fatorial" expression="1"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="fatorial" expression="fatorial * i"/>
+            </for>
+            <output expression="&quot;O fatorial de &quot; &amp; n &amp; &quot; &#233;: &quot; &amp; fatorial" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

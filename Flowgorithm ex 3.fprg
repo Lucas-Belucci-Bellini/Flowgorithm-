@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm ex 2"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-28 09:54:28 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMDk6Mzk6MTYgIjszMDA1"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMDk6NTQ6MjggIjszOzMxMTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="metros" type="Real" array="False" size=""/>
+            <declare name="decimetros" type="Real" array="False" size=""/>
+            <declare name="centimetros" type="Real" array="False" size=""/>
+            <declare name="milimetros" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o valor em metros: &quot;" newline="True"/>
+            <input variable="metros"/>
+            <assign variable="decimetros" expression="metros * 10"/>
+            <assign variable="centimetros" expression="metros * 100"/>
+            <assign variable="milimetros" expression="metros * 1000"/>
+            <output expression="metros &amp; &quot;m equivale a &quot; &amp; decimetros &amp; &quot;dm, &quot; &amp; centimetros &amp; &quot;cm e &quot; &amp; milimetros &amp; &quot;mm.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

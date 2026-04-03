@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm ex 2"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-28 09:55:24 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMDk6Mzk6MTYgIjszMDA1"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMDk6NTU6MjQgIjszOzMxMTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot;Digite o seu nome: &quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;O nome do operador &#233; &quot; &amp; nome" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

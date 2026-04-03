@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm ex 6"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-28 10:09:55 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMTA6MDc6MzggIjsyOTk2"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLVBUQzE1Qkk7MjAyNi0wMy0yODsiMTA6MDk6NTUgIjsxOzMxMDU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="peso" type="Real" array="False" size=""/>
+            <declare name="altura" type="Real" array="False" size=""/>
+            <declare name="imc" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o seu peso (ex: 70.5):&quot;" newline="True"/>
+            <input variable="peso"/>
+            <output expression="&quot;Digite a sua altura (ex: 1.75):&quot;" newline="True"/>
+            <input variable="altura"/>
+            <assign variable="imc" expression="peso / (altura * altura)"/>
+            <output expression="&quot;O seu IMC &#233;: &quot; &amp; imc" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
